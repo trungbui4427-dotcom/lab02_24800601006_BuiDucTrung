@@ -13,5 +13,6 @@ namespace bai02.qlsinhvien
         public string GioiTinh { get; set; } = "Nam";
         public string Khoa { get; set; } = string.Empty;
         public double? DiemTB { get; set; }
+
     }
 }
